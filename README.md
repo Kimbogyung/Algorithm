@@ -40,22 +40,22 @@
 
 
 ### Homework5
-[Calculator](https://github.com/Kimbogyung/Algorithm/blob/main/homework/PebblePlacement.pde)
+[PebblePlacement](https://github.com/Kimbogyung/Algorithm/blob/main/homework/PebblePlacement.pde)
 ![Alt homework11](homework/Pebble Placement Problem.png)
 
 
 ### Homework6
-[Calculator](https://github.com/Kimbogyung/Algorithm/blob/main/homework/BreadthFirstSearch.pde)
+[BreadthFirstSearch](https://github.com/Kimbogyung/Algorithm/blob/main/homework/BreadthFirstSearch.pde)
 ![Alt homework11](homework/BreadthFirstSearch.png)
 
 
 ### Homework7
-[Calculator](https://github.com/Kimbogyung/Algorithm/blob/main/homework/DeathFirstSearch.pde)
+[DeathFirstSearch](https://github.com/Kimbogyung/Algorithm/blob/main/homework/DeathFirstSearch.pde)
 ![Alt homework11](homework/DeathFirstSearch.png)
 
 
 ### Homework8
-[Calculator](https://github.com/Kimbogyung/Algorithm/blob/main/homework/MinimumSpanningTree.pde)
+[MinimumSpanningTree](https://github.com/Kimbogyung/Algorithm/blob/main/homework/MinimumSpanningTree.pde)
 ![Alt homework11](homework/MinimumSpanningTree.png)
 
 
